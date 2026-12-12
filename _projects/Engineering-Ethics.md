@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: "Beyond Regulatory Compliance: An Ethical Analysis of the Boeing 737 MAX"
