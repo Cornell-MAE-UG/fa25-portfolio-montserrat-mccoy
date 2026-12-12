@@ -3,7 +3,7 @@
 layout: project
 title: "Beyond Regulatory Compliance: An Ethical Analysis of the Boeing 737 MAX"
 description: Engineering Ethics Case Study
-image: /assets/images/hairdryer.png
+image: /assets/images/boeing737max.png
 permalink: /Engineering-Ethics/
 ---
 
