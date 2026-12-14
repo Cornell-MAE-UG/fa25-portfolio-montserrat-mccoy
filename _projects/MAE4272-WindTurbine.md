@@ -7,7 +7,7 @@ image: /assets/images/windturbine.png
 permalink: /MAE4272WindTurbine/
 ---
 
-*MAE 4272 – Fluids and Heat Transfer Laboratory | Cornell University*
+MAE 4272 – Fluids and Heat Transfer Laboratory
 
 ### Project Overview
 
