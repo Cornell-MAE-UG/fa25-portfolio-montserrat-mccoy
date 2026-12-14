@@ -4,6 +4,7 @@ title: Small Wind Turbine Design and Experimental Validation
 description: Aerodynamic Design, Computational Modeling, and Wind Tunnel Testing
 technologies: [MATLAB, CAD, LabVIEW, Aerodynamic Modeling, Experimental Testing]
 image: /assets/images/windturbine.png
+permalink: /MAE4272WindTurbine/
 ---
 
 *MAE 4272 – Fluids and Heat Transfer Laboratory | Cornell University*
